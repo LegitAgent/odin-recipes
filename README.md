@@ -1,0 +1,1 @@
+Making a cool project that will help me learn how to make simple websites using HTML only.
